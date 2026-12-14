@@ -148,5 +148,3 @@ def statcast_batter_run_value(year: int) -> pd.DataFrame():
         return data
     except HTTPException as error:
         raise ConnectionError(f"URL {error} is unreachable")
-    finally:
-        raise KeyError(f"An Error Occurred in Acquiring the Data")
